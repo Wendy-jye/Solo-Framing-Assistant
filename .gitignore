@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+.vscode/
+.idea/
+*.pdf
+*.docx
+*.mp4
+*.avi
+.DS_Store
+Thumbs.db
