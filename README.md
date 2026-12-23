@@ -2,9 +2,9 @@
 
 **English** · [简体中文](README_CN.md)
 
-**Undergraduate capstone · December 2025 – June 2026**
+**Undergraduate Capstone Project · December 2025 – June 2026**
 
-Completed in **June 2026**. The original notebook was prepared for GitHub in December 2026. Repository dates reflect archival work and publication.
+Originally developed in a Jupyter Notebook, the prototype was later adapted to run as a standalone Python script.
 
 How can a solo creator switch from a centered shot to a shot with room for captions without walking back to the camera? This Python prototype reads hand gestures and shows three virtual lights on a mirrored webcam preview.
 
